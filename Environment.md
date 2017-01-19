@@ -1,0 +1,3 @@
+#Environment
+
+  The Testrig 2.0 Environment is built on a base Ubuntu 15.04 ‘vivid vervet’ distribution in order to build a customized ‘Live CD’. A Live CD is a resident to memory only bootable Linux instance that does not maintain persistence across reboots. In most aspects the TestRig 2.0 environment is not substantially different than many other minimal Linux environments with the exception of using a Web10G 4.1 kernel in order to support enhanced data gathering methods. Additionally, certain system parameters have been set to optimal values in order to facilitate single stream bulk data network testing. [List changes here]. 
