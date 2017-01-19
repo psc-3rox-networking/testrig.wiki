@@ -1,4 +1,4 @@
-FAQ:
+# Frequently Asked Questions
 
 1. ***How do I sign up for the TestRig 2.0 service?***  
 
